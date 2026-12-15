@@ -1,0 +1,94 @@
+
+:root {
+  /* Brand & Accent */
+  --pp-accent: #3978f6;
+  --pp-accent-hover: #2864df;
+  --pp-accent-deep: #1e50bd;
+  --pp-accent-soft: rgba(57, 120, 246, 0.10);
+  --pp-accent-glow: rgba(57, 120, 246, 0.22);
+
+  /* Surfaces - Light Theme */
+  --pp-bg-app: #edf1f8;
+  --pp-bg-surface: #ffffff;
+  --pp-bg-panel: #f7f9fc;
+  --pp-bg-hover: #eef3fb;
+  --pp-bg-active: #e5edfb;
+  --pp-bg-chat: #f3f6fc;
+  --pp-bg-input: #ffffff;
+  --pp-bg-modal: #ffffff;
+  --pp-bg-banner: #edf4ff;
+
+  /* Message Bubbles */
+  --pp-bubble-out: #dce9ff;
+  --pp-bubble-out-text: #172b4d;
+  --pp-bubble-in: #ffffff;
+  --pp-bubble-in-text: #24334d;
+
+  /* Typography */
+  --pp-text-primary: #17243b;
+  --pp-text-secondary: #64748b;
+  --pp-text-muted: #94a3b8;
+  --pp-text-inverse: #ffffff;
+
+  /* Borders & Dividers */
+  --pp-border: #e7ecf4;
+  --pp-border-strong: #d5deeb;
+
+  /* Status Colors */
+  --pp-online: #22c58b;
+  --pp-offline: #94a3b8;
+  --pp-read-tick: #3978f6;
+  --pp-danger: #e5485d;
+  --pp-danger-soft: rgba(229, 72, 93, 0.10);
+  --pp-warning: #d99128;
+  --pp-warning-soft: rgba(217, 145, 40, 0.12);
+
+  /* Shadows */
+  --pp-shadow-sm: 0 2px 6px rgba(23, 36, 59, 0.04);
+  --pp-shadow-md: 0 8px 24px rgba(23, 36, 59, 0.08);
+  --pp-shadow-lg: 0 18px 48px rgba(23, 36, 59, 0.13);
+
+  /* Radii */
+  --pp-radius-sm: 8px;
+  --pp-radius-md: 12px;
+  --pp-radius-lg: 18px;
+  --pp-radius-full: 9999px;
+
+  /* Layout */
+  --pp-sidebar-width: 360px;
+  --pp-header-height: 68px;
+}
+
+[data-theme='dark'] {
+  /* Surfaces - Dark Theme */
+  --pp-bg-app: #0b1120;
+  --pp-bg-surface: #121c2e;
+  --pp-bg-panel: #162238;
+  --pp-bg-hover: #1d2b43;
+  --pp-bg-active: #253752;
+  --pp-bg-chat: #0e1829;
+  --pp-bg-input: #1d2b43;
+  --pp-bg-modal: #17243a;
+  --pp-bg-banner: #1b2d49;
+
+  /* Message Bubbles */
+  --pp-bubble-out: #244d91;
+  --pp-bubble-out-text: #f0f5ff;
+  --pp-bubble-in: #1b2a40;
+  --pp-bubble-in-text: #e7edf8;
+
+  /* Typography */
+  --pp-text-primary: #edf3ff;
+  --pp-text-secondary: #a7b5cc;
+  --pp-text-muted: #8292ab;
+  --pp-text-inverse: #ffffff;
+
+  /* Borders */
+  --pp-border: #25344c;
+  --pp-border-strong: #354762;
+
+  /* Shadows */
+  --pp-shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.18);
+  --pp-shadow-md: 0 8px 24px rgba(0, 0, 0, 0.25);
+  --pp-shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.35);
+}
